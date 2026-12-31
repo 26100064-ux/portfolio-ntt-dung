@@ -12,7 +12,7 @@ THONG_TIN = {
     "Ngày sinh": "19/11/2008",
     "Mã sinh viên": "26100064",
     "Lớp": "QHY4",
-    "Trường": "Đại học Y Dược-Đại học Quốc gia hà Nội",
+    "Trường": "Đại học Y Dược-Đại học Quốc gia Hà Nội",
     "Ngành học": "Y Khoa",
     "Email": "26100064@vnu.edu.vn",
 }
